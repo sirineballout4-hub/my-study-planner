@@ -1,0 +1,49 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    color:lightcoral;
+}
+header{
+    background-color: brown;
+    color:white;
+    text-align: center;
+    padding: 30px;
+}
+header h1{
+    margin-bottom: 10px;
+}
+main{
+    width: 85%;
+    margin:30px auto;
+}
+main h2{
+    color: gold;
+    margin-bottom: 15px;
+}
+main>p{
+    margin-bottom: 25px;
+}
+section{
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+section div{
+    background-color: hotpink;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+}
+section h3{
+    color: blueviolet;
+    margin-bottom: 8px;
+}
+section p{
+    margin: 8px 0;
+}
